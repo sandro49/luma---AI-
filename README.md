@@ -1,8 +1,8 @@
-# luma---AI-
-Luma My Personal AI Avatar 
+# luna-my Personal AI Avatar 
+Luna My Personal AI Avatar 
 ## Welcome to Luna
 
-Luma is my personal AI avatar.
+Luna is my personal AI avatar.
 
 ### Features
 - Realistic female AI avatar
